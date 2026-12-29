@@ -1,5 +1,5 @@
 # Piston Fails
-This is a client-side Minecraft mod for 26.3 fabric that visualizes what and how many blocks a piston failed to move.
+This is a client-side Minecraft mod for 26.3+ fabric that visualizes what and how many blocks a piston failed to move.
 
 ### Features
 - when a piston tries to push over 12 blocks but cant, a highlight appears on the blocks, with their count
